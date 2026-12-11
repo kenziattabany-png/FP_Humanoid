@@ -1,0 +1,16 @@
+{
+  "Q": {
+    "pins": [23, 13, 14],
+    "frames": [
+      {"angles": [45, 45, 0], "duration": 800},
+      {"angles": [90, 90, 15], "duration": 800}
+    ]
+  },
+  "E": {
+    "pins": [27, 26],
+    "frames": [
+      {"angles": [45, 45], "duration": 800},
+      {"angles": [60, 60], "duration": 800}
+    ]
+  }
+}

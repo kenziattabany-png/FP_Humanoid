@@ -1,0 +1,3 @@
+C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\Serial_Monitor.dir/objects.a
+C:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\Serial_Monitor.dir/objects.a @CMakeFiles\Serial_Monitor.dir\objects1.rsp
+C:\Qt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\Serial_Monitor.dir/objects.a -Wl,--no-whole-archive -o Serial_Monitor.exe -Wl,--out-implib,libSerial_Monitor.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\Serial_Monitor.dir\linkLibs.rsp

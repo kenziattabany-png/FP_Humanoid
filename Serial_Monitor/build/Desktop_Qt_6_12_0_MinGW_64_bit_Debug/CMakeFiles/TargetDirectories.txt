@@ -1,0 +1,9 @@
+C:/Code/Qt/Serial_Monitor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/Serial_Monitor.dir
+C:/Code/Qt/Serial_Monitor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+C:/Code/Qt/Serial_Monitor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir
+C:/Code/Qt/Serial_Monitor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/list_install_components.dir
+C:/Code/Qt/Serial_Monitor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/install.dir
+C:/Code/Qt/Serial_Monitor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/install/local.dir
+C:/Code/Qt/Serial_Monitor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/install/strip.dir
+C:/Code/Qt/Serial_Monitor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/Serial_Monitor_autogen_timestamp_deps.dir
+C:/Code/Qt/Serial_Monitor/build/Desktop_Qt_6_12_0_MinGW_64_bit_Debug/CMakeFiles/Serial_Monitor_autogen.dir
